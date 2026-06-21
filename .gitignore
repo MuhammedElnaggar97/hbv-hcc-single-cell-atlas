@@ -1,0 +1,36 @@
+# Data — never commit
+*.h5ad
+*.h5seurat
+*.rds
+*.mtx
+*.mtx.gz
+*.loom
+*.csv
+*.tsv
+*.tsv.gz
+*.pdf
+*.png
+*.svg
+
+# Environments
+07_Environments/
+venv/
+.venv/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Secrets — never commit
+*.env
+.env
+*token*
+*secret*
+kaggle.json
+.kaggle/
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
